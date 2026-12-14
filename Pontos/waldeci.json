@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "dataBackup": "2026-12-14T15:13:54.287Z",
+  "dataBackup": "2026-12-14T15:14:24.000Z",
   "config": {
     "jornadaDiaria": 5,
     "intervaloMinimo": 20,
@@ -778,6 +778,14 @@
       "saida": "12:19",
       "obs": "",
       "_t": 1797261233304
+    },
+    "2026-12-11": {
+      "entrada": "07:00",
+      "saidaIntervalo": "11:40",
+      "voltaIntervalo": "12:00",
+      "saida": "12:20",
+      "obs": "",
+      "_t": 1797261263472
     }
   },
   "excluidos": {
